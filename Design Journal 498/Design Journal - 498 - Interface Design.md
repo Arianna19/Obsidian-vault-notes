@@ -562,7 +562,7 @@ Link to Pitch Presentation: https://docs.google.com/presentation/d/1pZT5WTYhyUTX
 
 - Introduced Alexis, Bryton, and Santiago to represent different user needs and technology comfort levels.
     
-- Used their needs to guide decisions around visual appeal, simplicity, accessibility, and dashboard organization.
+- Used their needs to guide decisions around visual appeal, simplicity, accessibility and dashboard organization.
 
 ### Layout & Interface
 
