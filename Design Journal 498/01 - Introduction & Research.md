@@ -1,42 +1,3 @@
-Topic Selection : Production Project : ARTIVAULT (B2B)
-
-# Preface
-
-- I chose to go with Track 1 being Artivault because it's a design challenge I've never faced in the passed before. I mainly specialized in Business to Customer challenges in the past and I'm taking this opportunity to create a Business to Business design. By doing so I'm also envisioning this design to contribute to my overall portfolio for future employment. Overall, this choice was made to solely step out of my comfort zone as a designer. 
-
-![B2B_track_Description.png]
-![This is an image of project description](images/B2B_track_Description.png)
-
-
-[[## At a Glance Overview from Company's Description Document]]
-##### Keywords: 
-			1. Artifact
-			2. Inventory 
-			3. Incident Management 
-			4. Tracking 
-			5. Perseveration Tickets
-
-##### Important questions to ask: 
-- *What does it mean "Before an item degrades"* : Does it mean the ticket or art
-##### Good to remember: 
-			1. DO NOT overwhelm the users
-			2. Triage is important and hierarchies will influence it
-			3. Efficiency matters (i.e. logging, status, updates)
-
-##### Main motivation will be:
-			1. Filtering systems:
-					a. Medium 
-					b. Location 
-					c. Time 
-					d. Severity tiers
-			2. Audit History 
-					a. Tracking 
-					b. inspection 
-			3. Incident Ticketing
-					a. Tagging system
-					b. Triage system 
-					c. Labeling (i.e. legends, colour codes)
-
 # Design Pillars 
 
 1. Usefulness
@@ -207,4 +168,4 @@ Why it doesn't work well?
 
 ---
 
-[[00 - Journal Home]] · [[00 - Journal Home]] · [[02 - User Research & Requirements]]
+[[00 - Journal Home]] · [[02 - User Research & Requirements]]
