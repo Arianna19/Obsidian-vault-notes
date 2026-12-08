@@ -1,0 +1,103 @@
+# User Assumptions/Data Interpretation
+##### Data Interpretation Approach
+[[	Persona Map on Figma with a mix of Affinity Diagramming]]
+		- Link:   
+		[https://www.figma.com/board/d3EpxpeCnAKdIplVabUhBV/EmpathyMaps_498_Artivault?t=lH8eTZCQpcUQHqdf-6](https://www.figma.com/board/d3EpxpeCnAKdIplVabUhBV/EmpathyMaps_498_Artivault?node-id=17-1990&t=s9MU6RfQtC61Ij55-4)
+
+# List of Key Features
+##### Features important to test (3)
+	1. Damage sorting/severity levels;
+	2. Filtering systems for searching artwork;
+	3. Personalization keys for case by case situations. 
+
+##### Important to Remember to this date from Artivault Sales, Dev and Product Manager
+
+1. Sales:
+		<ul>1. Prospects are asking for a dense master table (overview) where users can view artifact records with custom sorting and filters for medium, location, and acquisition date; </ul>
+		<ul> 2. A major museum director is comparing us to legacy software. Their team requires multi-row selection with a header export button to quickly export filtered grid selections as custom PDF sheets or CSV manifests. Staff also need to stack filter rules (e.g., acquisition dates, gallery wings, conservation status) and save these setups as Custom View Presets to avoid rebuilding search queries daily. Like: Acquired 2018-2020 AND Wing B AND Condition: Good </ul>
+2. Dev: 
+		<ul> 1. Do not think of live auto-refresh! It kills performance. Include a manual refresh button with a 'Last Synced' timestamp in the table header; </ul>
+		<ul> 2. Performing batch edits or exports on 5,000 records simultaneously results in browser freezing! Cap row selection at 50 items per operation, and introduce pagination choices (25, 50, or 100 items per view) to prevent rendering entire record sets within the web page. </ul>
+3. Product Manager
+		<ul> 1. We need an urgent triage feed to log damage tickets with severity tags (Low, Moderate, Critical) so alerts sit clearly apart from normal inventory; </ul>
+		<ul> 2. When users select an item from the grid, route them directly into a dedicated artifact detail page. Conservators and registrars need an exhaustive view showing high-resolution imagery, descriptive cataloging data, and related condition logs in one unified layout. </ul>
+
+# List of Detailed Features
+##### Links to user flow
+[[	User Flow on Figma]]  
+		-  Link: https://www.figma.com/board/d3EpxpeCnAKdIplVabUhBV/EmpathyMaps_498_Artivault?node-id=17-1991&t=s9MU6RfQtC61Ij55-4
+
+##### Wireframing Prototype 1 (2026-09-29)  
+
+Link to Prototype 1:   
+https://www.figma.com/design/lzBgjmTrpfn34zzNeVUofv/Prototype1_498_Artivault?m=auto&t=e4i1wkqm6nIfcCDF-1  
+
+Focus: 
+1. `General view: Search screen, Create Damage Ticket screen, Collection Overview screen;`
+2. `Ticketing management: (Critical, Moderate, Low);`
+3. `Two users were focused on: Santiago and Bryton.`  
+
+*All icons are placeholders, assets will be thought about at the very last stage due to it being a very low priority for now. Data organization and filtering as well as customisation are the main issues*
+
+Key Factors and Reasoning Behind: 
+###### - Searching and filtering have a "personalized preset" option  
+
+ Why?   
+ 
+1. Noticed how users from other ticketing/incident platforms highly dislike having to search for new elements every time;
+2. . Following Don Norman's Principles about visibility, users dislike having to redo things or start again. The human brain typically follows the easiest way to do things;
+[https://www.heurio.co/don-norman-principles-of-design](https://www.heurio.co/don-norman-principles-of-design)
+3.  Personal main inspiration was while playing the video game _Palworld, there's a rotation preset option for the Pals_ in your inventory which I found practical, quick and easy to use.`  
+4. Doing this preset save option makes it that every user has to have a personal profile now which ads need for a login page
+	
+[[presetExample_Palworld.webp]]
+![This is an image of Palworld](images/presetExample_Palworld.webp)
+
+
+###### - "Damage Ticket" page creation  
+
+Why?    
+
+1. Main concern of the project;
+2. Encountered in many user flows; 
+3. Added a reward system: many ticketing platforms don't reward users or add satisfaction elements. This was added to stand out from other platforms. Also based self off of Don Norman's feedback criterion (shows the users they're getting somewhere).  
+
+###### - "Quick Overview board" page creation  
+
+Why?  
+
+1. Considering managerial positions (User flow: Santiago);
+2. Quickly glance at the state of the museums inventory;
+3. Users don't have to search for information.
+
+###### - "Urgent Damage Triage" window creation  
+
+Why?    
+
+1. Specific request from product manager;
+2. Able to minimize this window to help with information overload; 
+3. The window doesn't leave the screen only gets smaller for users to find it easily;
+4. Similar to chat boxes on websites so that the users are familiar with the way it works.
+
+###### - "Artifact detail page" window creation  
+
+Why?    
+
+1. When selected from collection overview page the user is directed to the page;
+2. Has easy view for log history good and bad of the artifact and separate to filter just the incidents;
+3. Quick actions menu that can be done to the detail page for users;
+4. Good tagging methods for easily searching the artifact in the collections overview page;
+5. Users are allowed to add personal notes;
+6. Details and history of artifact available at an easy glance.
+
+# User Form Prototype 1  
+##### Motivation behind the form:  
+For the feedback form, I wanted to focus on how people understand the prototype visually. Since Artivault is still an early wireframe, I am not testing full functionality yet. I am testing the layout, information hierarchy, labels, and overall organization. The questions focus on the Collection Overview, filters, artifact details, damage tickets, triage, and dashboard. I want to see what feels clear and what feels confusing. I also want to know what users notice first and where they would naturally look for information. The answers will help me find areas that need to be simplified or reorganized before I make the prototype more interactive.  
+
+Link to Google Docs:   
+
+https://docs.google.com/forms/d/e/1FAIpQLSc36mMpYvWD0eGBj9RIcrUQPh6sdHybdJhMJz5y3Qbou6tOgw/viewform?usp=publish-editor
+
+---
+
+[[01 - Introduction & Research]] · [[00 - Journal Home]] · [[03 - Visual Direction & Prototype Iterations]]
