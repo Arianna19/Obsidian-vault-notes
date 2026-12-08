@@ -576,7 +576,7 @@ Link to Pitch Presentation: https://docs.google.com/presentation/d/1pZT5WTYhyUTX
 
 ### Visual Direction
 
-- Used frosted-glass effects, geometric shapes, and colours to create a modern identity.
+- Used frosted-glass effects, geometric shapes and colours to create a modern identity.
     
 - Wanted to avoid the outdated appearance common in traditional management software.
     
@@ -584,7 +584,7 @@ Link to Pitch Presentation: https://docs.google.com/presentation/d/1pZT5WTYhyUTX
 
 ### User Feedback
 
-- Highlighted positive feedback about the modern appearance, colour variety, and cube patterns.
+- Highlighted positive feedback about the modern appearance, colour variety and cube patterns.
     
 - Also included criticism about the light theme being too bright.
     
